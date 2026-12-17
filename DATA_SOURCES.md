@@ -60,7 +60,7 @@ Legacy snapshot date label for the included metadata package: **2026-09-10**. Or
 - Documentation: <https://docs.polymarket.com/api-reference/markets/get-prices-history>
 - Endpoint: `GET https://clob.polymarket.com/prices-history?market={yes_token_id}&interval=max`.
 - Fields used: Unix timestamp `t` and YES-token price `p`.
-- Limitation: explicit long start/end windows were rejected by the live API, so the supported compressed full-history mode is used. Only 3 of 11 accepted cross-platform pairs returned histories on both platforms. This sparse coverage is reported as a limitation, not silently dropped.
+- Limitation: explicit long start/end windows were rejected by the live API, so the supported compressed full-history mode is used. The retained archive (bad72f8883) returned histories from both venues for 2 of its 12 requested pairs. The alternative archive (627b27c83f) returned 3 of its 11. The retained panel contains 14 daily rows across two Florida pairs. Source observation times survive, but the prices are asynchronous and do not establish executable comparisons.
 
 ## Approved revision: evidence and provenance
 
@@ -81,9 +81,15 @@ The approved [2026-10-15-01 source bundle](output/paper-revision/2026-10-15-01/c
 
 Case assertions and relation labels are bound to all supplied input fields, including questions, source fields, rules, windows, exceptions and explicitly linked new evidence. Mutation fails closed pending re-audit; hash agreement does not certify exhaustive governing coverage. Raw Kalshi series metadata retain `contract_url` and `terms_url`; the unresolved gap is the contents and historical applicability of those linked specifications. Current PDFs contain additional death, accelerated-call and announcement provisions and are not silently substituted for historical versions. The presidential death/interruption witness is withheld. Minerals' binary label is conditional on its archived question-rule model, with platform fallbacks uncertified. Single-contract suit evidence has no pairwise relation. Fractional payout mappings cannot enter binary-event coherence restrictions.
 
+### November benchmark package
+
+The [documentary package](_bundle/research-note/README.md) retains the source bodies for seven contracts, ordered suit protocol responses, full candidate inventories and raw-record projections for all thirteen candidate pairs in their union and the retained California families. Kalshi’s selected-series entries expose `contract_url` and `contract_terms_url`. Some public events are verified through linked independent documents. The California election PDF and dated New Jersey public documents are also preserved locally with checksums.
+
+Among the 7,249 Gamma contracts, three market records and 287 contracts’ parent events have September 11 updates. The latter correspond to 98 of 2,634 distinct events. A later update field cannot establish that the text of the rule changed on that date.
+
 ### Named rule deadlines versus metadata timestamps
 
-The explicit deadlines use Eastern Time. `America/New_York` is on daylight-saving time (UTC−04:00) on all three dates. The UTC conversions below were checked with Python's `zoneinfo`; the difference is the operative deadline minus Gamma `endDate`. These meanings are retained separately. No bulk deadline parser, metadata replacement or new price-window analysis was added.
+The explicit deadlines use Eastern Time. `America/New_York` is on daylight-saving time (UTC−04:00) on all three dates. The UTC conversions below were checked with Python's `zoneinfo`; the difference is the operative deadline minus Gamma `endDate`. The exact difference between the two venues’ substantive Khamenei cutoffs is unknown. No bulk deadline parser, metadata replacement or new price-window analysis was added.
 
 | Gamma market | Metadata `endDate` (UTC) | Written-rule deadline (ET) | Rule deadline (UTC) | Difference |
 |---|---|---|---|---|

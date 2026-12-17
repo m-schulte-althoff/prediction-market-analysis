@@ -1,0 +1,224 @@
+{
+  "base_input_sha256": {
+    "kalshi-markets-s120-2026-09-10.json": "5bf5b537d3d1ef627f0b4ba6bc5ddc0ed73f63d651fa9f4b6bc98d01d975d062",
+    "polymarket-nonsports-markets-v2-n8000-2026-09-10.json": "c7ec0b4b91ed9ddfbbe3961c4b3b70f5c2d3b340bf4a86eb2d83b4ee6e16eb13",
+    "representation-cases-2026-09-10.json": "ae6c8a6d482c987094dfc21671c2ef219efece53d39d275d93322dc32b97211a",
+    "case-source-bundle.json": "8d2a8e18778b6b1f9c127a0af38a5312634478390dcb34d9a3288b706048959c"
+  },
+  "records": [
+    {
+      "case": "hilton",
+      "side": "a",
+      "stable_id": "KXCAGOVPRIMARY1ST-26JUN02-1ST-SHIL",
+      "october_file": "kalshi-hilton-historical-2026-10-13.json",
+      "json_pointer": "$.market",
+      "source_route": "GET /trade-api/v2/historical/markets/KXCAGOVPRIMARY1ST-26JUN02-1ST-SHIL (hilton-settlement-evidence-2026-10-13.json:kalshi_source)",
+      "sha256": "feba3058cca9ebb1523f364d3afafbe0740d32e53b5f42e425d1730865f12586",
+      "source_original": "output/paper-revision/2026-10-12-01/scratch-empirics/kalshi-hilton-historical-2026-10-13.json",
+      "primary_locator": "kalshi-markets-s120-2026-09-10.json:$.markets[10549]",
+      "primary_bundle_whole_object_equal": true,
+      "event_locator": null,
+      "event_whole_object_equal": null,
+      "followup_whole_object_equal": false,
+      "diff_keys_followup_vs_bundle": [
+        "liquidity_dollars",
+        "open_interest_fp",
+        "sample_category",
+        "sample_series_ticker",
+        "series_settlement_sources",
+        "series_title",
+        "settlement_bounds_type"
+      ],
+      "series_archived_locator": "kalshi-markets-s120-2026-09-10.json:$.selected_series[84]",
+      "series_ticker": "KXCAGOVPRIMARY1ST",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/ELECTIONPLACE.pdf",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/ELECTIONPLACE.pdf",
+      "outcome": {
+        "notional_value_dollars": "1.0000",
+        "status": "finalized",
+        "result": "no",
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-07-11T00:39:59.561815Z"
+      }
+    },
+    {
+      "case": "hilton",
+      "side": "b",
+      "stable_id": "825460",
+      "october_file": "hilton-gamma-id-825460-lead-check.json",
+      "json_pointer": "$",
+      "source_route": "GET /markets/825460 (hilton-lead-verification.json:source)",
+      "sha256": "ac9df5918c772c8382bdcf93aa1b7fee35a578745369d4fcd2a404ac5ecbdca8",
+      "source_original": "output/paper-revision/2026-10-12-01/scratch-empirics/hilton-gamma-id-825460-lead-check.json",
+      "primary_locator": "polymarket-nonsports-markets-v2-n8000-2026-09-10.json:$.markets[4535]",
+      "primary_bundle_whole_object_equal": true,
+      "event_locator": null,
+      "event_whole_object_equal": null,
+      "followup_whole_object_equal": false,
+      "diff_keys_followup_vs_bundle": [
+        "$schema",
+        "events",
+        "pagerDutyNotificationEnabled",
+        "requiresTranslation"
+      ],
+      "outcome": {
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "closedTime": "2026-06-10 20:05:30+00"
+      }
+    },
+    {
+      "case": "khamenei",
+      "side": "a",
+      "stable_id": "KXKHAMENEIOUT-AKHA-26JUL01",
+      "october_file": "khamenei-kalshi-july-current.json",
+      "json_pointer": "$.market",
+      "source_route": "GET /trade-api/v2/historical/markets/KXKHAMENEIOUT-AKHA-26JUL01 (khamenei-restored-settlement-evidence.json:sources.kalshi_current)",
+      "sha256": "7424e7c1b05ff56a96e13187f1b5028386436cac95367e957eedadac3995a2d5",
+      "source_original": "output/paper-revision/2026-10-12-01/scratch-lead-data-followup/khamenei-kalshi-july-current.json",
+      "primary_locator": "kalshi-markets-s120-2026-09-10.json:$.markets[1972]",
+      "primary_bundle_whole_object_equal": true,
+      "event_locator": null,
+      "event_whole_object_equal": null,
+      "followup_whole_object_equal": false,
+      "diff_keys_followup_vs_bundle": [
+        "liquidity_dollars",
+        "sample_category",
+        "sample_series_ticker",
+        "series_settlement_sources",
+        "series_title",
+        "settlement_bounds_type"
+      ],
+      "series_archived_locator": "kalshi-markets-s120-2026-09-10.json:$.selected_series[19]",
+      "series_ticker": "KXKHAMENEIOUT",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/WLEADEROUT.pdf",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/WLEADEROUT.pdf",
+      "outcome": {
+        "notional_value_dollars": "1.0000",
+        "status": "finalized",
+        "result": "scalar",
+        "settlement_value_dollars": "0.4500",
+        "settlement_ts": "2026-03-01T03:19:27.389859Z"
+      }
+    },
+    {
+      "case": "khamenei",
+      "side": "b",
+      "stable_id": "661699",
+      "october_file": "khamenei-polymarket-june-current.json",
+      "json_pointer": "$",
+      "source_route": "GET /markets/661699 (khamenei-restored-settlement-evidence.json:sources.polymarket_current)",
+      "sha256": "d1e48a6551328aa46b808c65d5f72f4dfa2e44e003ff82745774b079f6568308",
+      "source_original": "output/paper-revision/2026-10-12-01/scratch-lead-data-followup/khamenei-polymarket-june-current.json",
+      "primary_locator": "polymarket-nonsports-markets-v2-n8000-2026-09-10.json:$.markets[4022]",
+      "primary_bundle_whole_object_equal": true,
+      "event_locator": null,
+      "event_whole_object_equal": null,
+      "followup_whole_object_equal": false,
+      "diff_keys_followup_vs_bundle": [
+        "$schema",
+        "events",
+        "pagerDutyNotificationEnabled",
+        "requiresTranslation"
+      ],
+      "outcome": {
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "closedTime": "2026-03-01 00:02:17+00"
+      }
+    },
+    {
+      "case": "suit",
+      "side": "a",
+      "stable_id": "546814",
+      "october_file": "suit-market-current.json",
+      "json_pointer": "$",
+      "source_route": "Gamma singleton market object. Stable provenance lookup /markets/546814; exact follow-up HTTP request not retained in source_versions",
+      "sha256": "a748922d8f3655988e7d3ca65b0b3ac8f39593b669c46ea78a11aa4541ea32c0",
+      "source_original": "output/paper-revision/2026-10-12-01/scratch-theory/suit-market-current.json",
+      "primary_locator": null,
+      "primary_bundle_whole_object_equal": null,
+      "event_locator": "representation-cases-2026-09-10.json:$.polymarket_events['will-zelenskyy-wear-a-suit-before-july'].markets[0]",
+      "event_whole_object_equal": false,
+      "followup_whole_object_equal": true,
+      "diff_keys_followup_vs_bundle": [],
+      "outcome": {
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "closedTime": "2025-07-09 00:30:39+00"
+      }
+    },
+    {
+      "case": "minerals",
+      "side": "a",
+      "stable_id": "521607",
+      "october_file": "minerals-march-event-current.json",
+      "json_pointer": "$[0].markets[0]",
+      "source_route": "Gamma single-entry event-list response; corresponding documented event route GET /events?slug=ukraine-agrees-to-give-trump-rare-earth-metals-before-april, exact follow-up HTTP request not in source_versions",
+      "sha256": "30f1cd4a4c2246e70ccc9d393c1b63951c8c172383385b0058aa252ca73a788a",
+      "source_original": "output/paper-revision/2026-10-12-01/scratch-theory/minerals-march-event-current.json",
+      "primary_locator": null,
+      "primary_bundle_whole_object_equal": null,
+      "event_locator": "representation-cases-2026-09-10.json:$.polymarket_events['ukraine-agrees-to-give-trump-rare-earth-metals-before-april'].markets[0]",
+      "event_whole_object_equal": false,
+      "followup_whole_object_equal": true,
+      "diff_keys_followup_vs_bundle": [],
+      "outcome": {
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "closedTime": "2025-03-25 00:21:27+00"
+      }
+    },
+    {
+      "case": "minerals",
+      "side": "b",
+      "stable_id": "532897",
+      "october_file": "minerals-april-event-current.json",
+      "json_pointer": "$[0].markets[0]",
+      "source_route": "Gamma single-entry event-list response; corresponding documented event route GET /events?slug=trump-x-ukraine-mineral-deal-signed-before-may, exact follow-up HTTP request not in source_versions",
+      "sha256": "b76c71a1c10bb477ee3f54e6836cc6f5b6660114231c57d9a64feb9a40ee8af8",
+      "source_original": "output/paper-revision/2026-10-12-01/scratch-theory/minerals-april-event-current.json",
+      "primary_locator": "polymarket-nonsports-markets-v2-n8000-2026-09-10.json:$.markets[2164]",
+      "primary_bundle_whole_object_equal": false,
+      "event_locator": "representation-cases-2026-09-10.json:$.polymarket_events['trump-x-ukraine-mineral-deal-signed-before-may'].markets[0]",
+      "event_whole_object_equal": false,
+      "followup_whole_object_equal": true,
+      "diff_keys_followup_vs_bundle": [],
+      "outcome": {
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "closedTime": "2025-05-04 01:10:41+00"
+      }
+    }
+  ],
+  "package_checksum": {
+    "kalshi-hilton-historical-2026-10-13.json": "feba3058cca9ebb1523f364d3afafbe0740d32e53b5f42e425d1730865f12586",
+    "hilton-gamma-id-825460-lead-check.json": "ac9df5918c772c8382bdcf93aa1b7fee35a578745369d4fcd2a404ac5ecbdca8",
+    "khamenei-kalshi-july-current.json": "7424e7c1b05ff56a96e13187f1b5028386436cac95367e957eedadac3995a2d5",
+    "khamenei-polymarket-june-current.json": "d1e48a6551328aa46b808c65d5f72f4dfa2e44e003ff82745774b079f6568308",
+    "suit-market-current.json": "a748922d8f3655988e7d3ca65b0b3ac8f39593b669c46ea78a11aa4541ea32c0",
+    "minerals-march-event-current.json": "30f1cd4a4c2246e70ccc9d393c1b63951c8c172383385b0058aa252ca73a788a",
+    "minerals-april-event-current.json": "b76c71a1c10bb477ee3f54e6836cc6f5b6660114231c57d9a64feb9a40ee8af8",
+    "suit-protocol-responses.json": "13b11ce714137c165d820f444ff56b0b20c21dc4a1d16cb894a098959a74d89f",
+    "suit-creator-update-responses.json": "19da5ba371f3b3fe15ebea737833ffef9650449d23723bcdd197f5d848d47e03"
+  },
+  "sources": {
+    "https://elections.cdn.sos.ca.gov/sov/2026-primary/sov/06-sov-summary.pdf": "June 2, 2026 primary: Becerra 28.0%, Hilton 24.6%, Steyer 22.8%; Hilton second.",
+    "https://apnews.com/article/5b13b69b708c4ed38e8f95f5fb41a597": "Iranian state media confirmed Khamenei's death following the February 28 attack.",
+    "https://cointelegraph.com/news/kalshi-founder-khamenei-market-carveout": "Reported price-based death settlement and fee/entry-cost reimbursements; original linked social posts returned 403.",
+    "https://www.president.gov.ua/en/news/vidbulasya-audiyenciya-prezidenta-ukrayini-v-korolya-niderla-98637": "Zelenskyy appeared in the Netherlands on June 24, 2025; no independent clothing classification is supplied.",
+    "https://home.treasury.gov/news/press-releases/sb0126": "Reconstruction investment fund agreement signed April 30, 2025.",
+    "https://me.gov.ua/News/Detail/91af98f8-9ae6-49ba-99ae-adb847fe493a?lang=en-GB": "Independently records the April 30, 2025 signing date."
+  },
+  "raw_response_bundle_bytes": 79358
+}

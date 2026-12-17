@@ -1,0 +1,292 @@
+{
+  "checked_at_utc": "2026-10-13T07:18:29.003416+00:00",
+  "sources": {
+    "kalshi_current": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXKHAMENEIOUT-AKHA-26JUL01",
+    "polymarket_current": "https://gamma-api.polymarket.com/markets/661699"
+  },
+  "input_sha256": {
+    "data/raw/kalshi-markets-s120-2026-09-10.json": "5bf5b537d3d1ef627f0b4ba6bc5ddc0ed73f63d651fa9f4b6bc98d01d975d062",
+    "data/raw/polymarket-nonsports-markets-v2-n8000-2026-09-10.json": "c7ec0b4b91ed9ddfbbe3961c4b3b70f5c2d3b340bf4a86eb2d83b4ee6e16eb13",
+    "output/paper-revision/2026-10-12-01/scratch-lead-data-followup/khamenei-kalshi-july-current.json": "7424e7c1b05ff56a96e13187f1b5028386436cac95367e957eedadac3995a2d5",
+    "output/paper-revision/2026-10-12-01/scratch-lead-data-followup/khamenei-polymarket-june-current.json": "d1e48a6551328aa46b808c65d5f72f4dfa2e44e003ff82745774b079f6568308"
+  },
+  "archived_kalshi": {
+    "can_close_early": true,
+    "close_time": "2026-03-01T03:06:25Z",
+    "created_time": "2026-01-08T23:04:02.181604Z",
+    "early_close_condition": "This market will close and expire early if the event occurs.",
+    "event_ticker": "KXKHAMENEIOUT-AKHA",
+    "exchange_index": 0,
+    "expected_expiration_time": "2027-01-01T05:00:00Z",
+    "expiration_time": "2026-07-01T14:00:00Z",
+    "expiration_value": "",
+    "last_price_dollars": "0.5400",
+    "latest_expiration_time": "2026-07-01T14:00:00Z",
+    "liquidity_dollars": "0.0000",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Before July 1, 2026",
+    "notional_value_dollars": "1.0000",
+    "open_interest_fp": "0.00",
+    "open_time": "2026-01-09T01:00:00Z",
+    "previous_price_dollars": "0.5400",
+    "previous_yes_ask_dollars": "1.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "scalar",
+    "rules_primary": "If Ali Khamenei leaves office before July 1, 2026, then the market resolves to Yes.",
+    "rules_secondary": "An announcement that the Ali Khamenei will leave the office within the next year is also encompassed by the Payout Criterion. If Ali Khamenei leaves solely because they have died, the associated market will resolve and the Exchange will determine the payouts to the holders of long and short positions based upon the last traded price (prior to the death). If a last traded price is not available or is not logically consistent, or if the Exchange determines at its sole discretion that the last traded prices prior to death do not represent a fair settlement value, the Outcome Review Committee will be responsible for making a binding determination of fair allocation.",
+    "sample_category": "Elections",
+    "sample_series_ticker": "KXKHAMENEIOUT",
+    "series_settlement_sources": [
+      {
+        "name": "ABC",
+        "url": "https://abcnews.go.com/"
+      },
+      {
+        "name": "Fox News",
+        "url": "https://www.foxnews.com/"
+      },
+      {
+        "name": "MSNBC",
+        "url": "https://www.msnbc.com/"
+      },
+      {
+        "name": "The Wall Street Journal",
+        "url": "https://www.wsj.com/"
+      },
+      {
+        "name": "Semafor",
+        "url": "https://www.semafor.com/"
+      },
+      {
+        "name": "The Information",
+        "url": "https://www.theinformation.com/"
+      },
+      {
+        "name": "CBS",
+        "url": "https://www.cbsnews.com/"
+      },
+      {
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/"
+      },
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/"
+      },
+      {
+        "name": "the Associated Press",
+        "url": "https://apnews.com/"
+      },
+      {
+        "name": "Politico",
+        "url": "https://www.politico.com/"
+      }
+    ],
+    "series_title": "Ali Khamenei out?",
+    "settlement_timer_seconds": 1800,
+    "settlement_ts": "2026-03-01T03:19:27.389859Z",
+    "settlement_value_dollars": "0.4500",
+    "status": "finalized",
+    "ticker": "KXKHAMENEIOUT-AKHA-26JUL01",
+    "title": "Will Ali Khamenei leave office before 2026-07-01T14:00:00.000Z?",
+    "updated_time": "2026-03-01T03:19:27.805582Z",
+    "volume_24h_fp": "0.00",
+    "volume_fp": "2656819.00",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Before July 1, 2026"
+  },
+  "archived_polymarket": {
+    "acceptingOrders": false,
+    "acceptingOrdersTimestamp": "2025-11-03T19:29:39Z",
+    "active": true,
+    "approved": true,
+    "archived": false,
+    "automaticallyActive": true,
+    "automaticallyResolved": true,
+    "bestAsk": 1,
+    "bestBid": 0.999,
+    "clearBookOnStart": true,
+    "clobTokenIds": "[\"9116770648672617954873502150906669109632013173266181691206825621739241400461\", \"23311563303783760858176166115231875564829760730498992986905724285046115223219\"]",
+    "closed": true,
+    "closedTime": "2026-03-01 00:02:17+00",
+    "comboStatus": "disabled",
+    "conditionId": "0x2e94bb8dd09931d12e6e656fe4fe6ceb3922bc3d6eab864bb6cd24773cf67269",
+    "createdAt": "2025-11-03T14:51:43.128826Z",
+    "customLiveness": 0,
+    "cyom": false,
+    "deploying": false,
+    "deployingTimestamp": "2025-11-03T18:53:49.760321Z",
+    "description": "This market will resolve to \"Yes\" if Iran's Supreme Leader, Ali Khamenei, is removed from power for any length of time by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nKhamenei will be considered to be removed from power if he resigns, is detained, or otherwise loses his position or is prevented from fulfilling his duties as Supreme Leader of Iran within this market's timeframe.\n\nThe primary resolution source for this market will be a consensus of credible reporting.",
+    "enableOrderBook": true,
+    "endDate": "2026-06-30T00:00:00Z",
+    "endDateIso": "2026-06-30",
+    "events": [
+      {
+        "active": true,
+        "archived": false,
+        "automaticallyActive": true,
+        "automaticallyResolved": true,
+        "closed": true,
+        "closedTime": "2026-03-01T00:02:17Z",
+        "commentCount": 8,
+        "createdAt": "2025-11-03T14:51:41.58504Z",
+        "creationDate": "2025-11-03T19:36:33.617126Z",
+        "cumulativeMarkets": false,
+        "cyom": false,
+        "deploying": false,
+        "description": "This market will resolve to \"Yes\" if Iran's Supreme Leader, Ali Khamenei, is removed from power for any length of time by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nKhamenei will be considered to be removed from power if he resigns, is detained, or otherwise loses his position or is prevented from fulfilling his duties as Supreme Leader of Iran within this market's timeframe.\n\nThe primary resolution source for this market will be a consensus of credible reporting.",
+        "enableNegRisk": false,
+        "enableOrderBook": true,
+        "endDate": "2026-06-30T00:00:00Z",
+        "eventMetadata": {
+          "context_requires_regen": true
+        },
+        "featured": false,
+        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/khamenei-out-as-supreme-leader-of-iran-in-2025-VNDMf5RqFLwB.jpg",
+        "id": "71692",
+        "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/khamenei-out-as-supreme-leader-of-iran-in-2025-VNDMf5RqFLwB.jpg",
+        "negRiskAugmented": false,
+        "new": false,
+        "openInterest": 0,
+        "pendingDeployment": false,
+        "requiresTranslation": false,
+        "resolutionSource": "",
+        "restricted": true,
+        "series": [
+          {
+            "active": true,
+            "archived": false,
+            "closed": false,
+            "commentCount": 13247,
+            "createdAt": "2025-06-15T22:52:24.996392Z",
+            "featured": false,
+            "icon": "",
+            "id": "10126",
+            "image": "",
+            "recurrence": "daily",
+            "requiresTranslation": false,
+            "restricted": true,
+            "seriesType": "single",
+            "slug": "khamenei-out",
+            "ticker": "khamenei-out",
+            "title": "Khamenei out",
+            "updatedAt": "2026-09-11T01:58:04.584842Z"
+          }
+        ],
+        "seriesSlug": "khamenei-out",
+        "showAllOutcomes": true,
+        "showMarketImages": true,
+        "slug": "khamenei-out-as-supreme-leader-of-iran-by-june-30-747",
+        "startDate": "2025-11-03T19:36:33.617129Z",
+        "ticker": "khamenei-out-as-supreme-leader-of-iran-by-june-30-747",
+        "title": "Khamenei out as Supreme Leader of Iran by June 30?",
+        "updatedAt": "2026-04-23T03:49:11.57304Z",
+        "version": "v1",
+        "volume": 8216307.646169,
+        "volume1mo": 4216830.007410999,
+        "volume1wk": 2413944.390112,
+        "volume1yr": 8216307.646168949
+      }
+    ],
+    "featured": false,
+    "feeType": null,
+    "feesEnabled": false,
+    "funded": false,
+    "groupItemThreshold": "0",
+    "groupItemTitle": "",
+    "hasReviewedDates": true,
+    "holdingRewardsEnabled": false,
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/khamenei-out-as-supreme-leader-of-iran-in-2025-VNDMf5RqFLwB.jpg",
+    "id": "661699",
+    "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/khamenei-out-as-supreme-leader-of-iran-in-2025-VNDMf5RqFLwB.jpg",
+    "lastTradePrice": 0.999,
+    "manualActivation": false,
+    "marketMakerAddress": "",
+    "negRisk": false,
+    "negRiskOther": false,
+    "negRiskRequestID": "",
+    "new": false,
+    "oneMonthPriceChange": -0.02,
+    "oneWeekPriceChange": -0.04,
+    "orderMinSize": 5,
+    "orderPriceMinTickSize": 0.001,
+    "outcomePrices": "[\"1\", \"0\"]",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "pagerDutyNotificationEnabled": false,
+    "pendingDeployment": false,
+    "question": "Khamenei out as Supreme Leader of Iran by June 30?",
+    "questionID": "0x0a742cadf4bb9cb0ad59080c7ebc1c3942e7b03b1b424331447ba5b23dfb7ae6",
+    "ready": false,
+    "requiresTranslation": false,
+    "resolutionSource": "",
+    "resolvedBy": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+    "restricted": true,
+    "rewardsMaxSpread": 3.5,
+    "rewardsMinSize": 200,
+    "rfqEnabled": false,
+    "slug": "khamenei-out-as-supreme-leader-of-iran-by-june-30-747",
+    "spread": 0.001,
+    "startDate": "2025-11-03T19:30:01.869381Z",
+    "startDateIso": "2025-11-03",
+    "submitted_by": "0x91430CaD2d3975766499717fA0D66A78D814E5c5",
+    "umaBond": "500",
+    "umaEndDate": "2026-03-01T00:02:17Z",
+    "umaResolutionStatus": "resolved",
+    "umaResolutionStatuses": "[\"proposed\"]",
+    "umaReward": "5",
+    "updatedAt": "2026-03-02T00:25:46.616335Z",
+    "version": "v1",
+    "volume": "8216307.646169",
+    "volume1mo": 4216830.007410999,
+    "volume1moClob": 4216830.007410999,
+    "volume1wk": 2413944.390112,
+    "volume1wkClob": 2413944.390112,
+    "volume1yr": 8216307.646168949,
+    "volume1yrClob": 8216307.646168949,
+    "volumeClob": 8216307.646169,
+    "volumeNum": 8216307.646169
+  },
+  "current_archived_same_fields": {
+    "kalshi_title": true,
+    "kalshi_rules_primary": true,
+    "kalshi_rules_secondary": true,
+    "kalshi_early_close_condition": true,
+    "kalshi_status": true,
+    "kalshi_result": true,
+    "kalshi_settlement_value_dollars": true,
+    "kalshi_settlement_ts": true,
+    "poly_question": true,
+    "poly_description": true,
+    "poly_closed": true,
+    "poly_umaResolutionStatus": true,
+    "poly_outcomes": true,
+    "poly_outcomePrices": true,
+    "poly_closedTime": true
+  },
+  "interpretation": "Observed contract settlement contrast: Kalshi 0.45 normalized dollars versus Polymarket resolved YES (1). Kalshi written death clause refers to pre-death last trade or committee fair allocation; Poly covers loss of office/duties. Dates are different and full clauses must be preserved. External contemporaneous reporting supports death/carveout narrative; exact allocation methodology and account reimbursements were not audited. No price misvaluation, trader confusion prevalence, complete rule-version history or redemption transactions established."
+}

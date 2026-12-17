@@ -1,5 +1,10 @@
 # Research Decisions
 
+## 2026-11-30
+
+Use eligibility for an externally stated forecast benchmark as the article’s question. Preserve the current and historical eleven-pair inventories separately and reconcile them by identifier. Treat written-rule determinacy as conditional on a rule version, stated facts and independently supplied inputs. The minerals agreement and suit classification do not yield independent factual labels from the final exchange response. Retain the prior data portfolio and model specifications. The November review’s proposed prospective test of analyst performance remains a separate study.
+
+
 ## 2026-10-15 — Approved P1–P6 manuscript revision
 
 - Organize the paper around three overlapping questions: what qualifies, how much pays, and which institutional inputs remain to be supplied. Explain California's top-two primary before interpreting Hilton's settlements. Define payoff divergence and conditional written-rule determinacy in connected prose; replace the unexplained semantic-differentiation label with concrete rule dimensions. Introduce each event before interpreting its records.

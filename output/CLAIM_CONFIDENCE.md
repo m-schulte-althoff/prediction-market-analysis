@@ -1,6 +1,6 @@
 # Claim confidence and disposition
 
-Updated 2026-10-15 under approved cycle 2026-10-15-01, P1–P6. Claim IDs preserve the former overview; row counts denote exhibits rather than independent mechanisms.
+Updated 2026-11-30 under approved November 30 execution of the November 25 plan, P1–P6. Claim IDs preserve the former overview; row counts denote exhibits rather than independent mechanisms.
 
 | ID | Claim | Current evidence and boundary |
 |---:|---|---|

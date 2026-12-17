@@ -254,7 +254,7 @@ def panel_coherence_readiness(panel: pd.DataFrame) -> pd.DataFrame:
     result["status"] = "not_estimable"
     result["reason"] = (
         "Automated metadata matching is not a complete-rule relation audit. "
-        "Daily resampling with up to seven-day forward fill lacks original quote times "
-        "and freshness/comparability validation. Supply separately audited observations."
+        "Source observation times are available. Daily resampling and up to seven-day forward fill "
+        "do not establish synchronized executable prices. Supply separately audited observations."
     )
     return result[columns]

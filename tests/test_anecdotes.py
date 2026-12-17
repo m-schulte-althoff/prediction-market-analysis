@@ -174,10 +174,15 @@ def test_observed_cases_separate_splits_disputes_and_chronology(tmp_path: Path) 
     assert case_price_diagnostics(observed).status.eq("not_estimable").all()
     minerals = indexed.loc["minerals-observed-chronology"]
     assert minerals.observed_settlement_a == minerals.observed_settlement_b == "1"
-    assert not minerals.truth_condition_divergent
+    assert minerals.truth_condition_divergent
+    assert minerals.scenario_payout_comparison == "observed agreement"
+    assert "unresolved" in minerals.written_rule_assessment_a
     suit = indexed.loc["suit-adjudication-episode"]
     assert suit.observed_settlement_a == "0"
-    assert not suit.determinacy_issue
+    assert (
+        indexed.loc[indexed.index == "suit-adjudication-episode", "determinacy_issue"].isna().all()
+    )
+    assert suit.scenario_payout_comparison == "inapplicable"
     assert suit.claim_relation == "not_applicable"
     assert suit.representation_status == "delegated_determination"
     settlement = suit["settlement_evidence"]
@@ -350,3 +355,22 @@ def test_preserved_evidence_source_hash_is_checked(tmp_path: Path) -> None:
     path.write_text(json.dumps(evidence))
     with pytest.raises(ValueError, match="hash"):
         load_case_evidence(path)
+
+@pytest.mark.parametrize("field", ["questionID", "conditionId", "clobTokenIds", "resolvedBy",
+                                   "negRisk", "outcomes"])
+def test_suit_link_binds_gamma_and_pinned_positions(field: str) -> None:
+    """Changing the market or its token orientation cannot preserve the audited link."""
+
+    evidence = _observed_evidence()
+    market = evidence["observed_cases"]["suit"]["a"]
+    if field in {"outcomes", "clobTokenIds"}:
+        market[field] = json.dumps(list(reversed(json.loads(market[field]))))
+    elif field == "negRisk":
+        market[field] = True
+    else:
+        market[field] = "0x" + "0" * 64
+    cases = build_representation_case_matrix(_rules_payload(), case_evidence=evidence)
+    row = cases.set_index("case_id").loc["suit-adjudication-episode"]
+    assert not row.claim_relation_validated
+    assert row.scenario_payout_comparison == row.coder_confidence == "withheld"
+    assert pd.isna(row.truth_condition_divergent)

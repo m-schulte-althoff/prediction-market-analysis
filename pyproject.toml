@@ -43,6 +43,7 @@ python_version = "3.12"
 strict = true
 warn_unreachable = true
 packages = ["src"]
+exclude_gitignore = true
 exclude = ["^output/paper-revision/", "^work/"]
 
 [[tool.mypy.overrides]]

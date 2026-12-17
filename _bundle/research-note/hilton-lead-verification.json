@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-10-13T05:54:02.663059+00:00",
+  "source": "https://gamma-api.polymarket.com/markets/825460",
+  "market_id": "825460",
+  "closed": true,
+  "resolution_status": "resolved",
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "outcome_prices": [
+    "1",
+    "0"
+  ],
+  "closedTime": "2026-06-10 20:05:30+00",
+  "full_description_matches_archived_steyer_advancement_rule_after_whitespace_normalization": true,
+  "sha256": "ac9df5918c772c8382bdcf93aa1b7fee35a578745369d4fcd2a404ac5ecbdca8",
+  "boundary": "Current official metadata plus resolution status, not an on-chain redemption audit or restored September snapshot."
+}

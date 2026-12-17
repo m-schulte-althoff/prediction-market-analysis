@@ -317,7 +317,9 @@ def run_analysis() -> None:
     write_research_status(
         OUTPUT_DIR / "RESEARCH_STATUS.md", contracts, models, cases, profiles, coherence
     )
-    write_paper_outline(OUTPUT_DIR / "PAPER_OUTLINE.md", contracts, models, cases, profiles)
+    write_paper_outline(
+        OUTPUT_DIR / "PAPER_OUTLINE.md", contracts, models, cases, profiles, matches
+    )
     LOGGER.info("Analysis package written under %s", OUTPUT_DIR)
 
 

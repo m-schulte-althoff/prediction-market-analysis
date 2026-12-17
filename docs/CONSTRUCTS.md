@@ -1,5 +1,14 @@
 # Construct Architecture
 
+## Benchmark eligibility and the unit of assessment
+
+A benchmark is the evaluator’s target over a stated domain of histories. For direct scoring of a binary probability, the normalized claim amount must reproduce the benchmark label throughout that domain. A documented transformation of several claims may also reproduce a target. Distinguish the versioned pair relation, the two amounts in one specified history, and the inputs that fix one rule’s amount. One separating history refutes unrestricted equivalence. Equal realized endpoints leave it open.
+
+The case matrix records `claim_relation`, `scenario_payout_comparison` and separate `written_rule_assessment_a/b` fields. The legacy `truth_condition_divergent` describes an assessed pair-level difference, including the two minerals rows. `determinacy_issue` is nullable and is false only when both assessments explicitly fix the amount. Use the assessment texts for inference. A single contract has an inapplicable pair comparison. Failed evidence validation withholds the assessment and coder confidence. The recorded outcome is excluded when deciding what independently fixes the amount.
+
+Kalshi records a normalized amount directly. A resolved Gamma binary endpoint implies an amount after orientation. Only the suit’s endpoint has an additional protocol payout check. Archives cannot verify individual receipts.
+
+
 ## Payable claims and the information needed to settle them
 
 The study examines when similarly presented prediction-market questions expose traders to different settlements. Its organizing questions are what qualifies, how much pays, and which institutional inputs remain to be supplied. Qualifying achievements, milestones, measurement conventions, deadlines, evidence authorities and exceptions can overlap within one contract. These are observable rule dimensions, not an exhaustive taxonomy or independently identified causal mechanisms. The archives preserve the supplied API descriptions and explicitly linked evidence; they do not establish exhaustive historical governing-rule coverage or designers' motives.

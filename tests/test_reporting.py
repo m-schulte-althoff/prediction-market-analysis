@@ -148,12 +148,18 @@ def test_manuscript_withholds_static_observed_claims_after_protocol_input_change
     evidence = json.loads(fixture.read_text(encoding="utf-8"))
     cases = add_claim_relations(pd.DataFrame(_observed_cases(evidence, "2026-09-10")))
     assert cases.claim_relation_validated.all()
-    contracts = pd.DataFrame({"platform": ["Kalshi"]})
+    # The manuscript is tied to both portfolio counts and the reproduced secondary estimate.
+    contracts = pd.DataFrame({"platform": ["Kalshi"] * 12251 + ["Polymarket"] * 7249})
+    models = pd.DataFrame([
+        ("cohort_exposure_adjusted", -.1243, .0411, -.2048, -.0438, 19500),
+        ("within_family_kalshi", -.0753, .0823, -.2366, .0861, 6345),
+        ("within_family_polymarket", -.0445, .0394, -.1218, .0327, 519),
+    ], columns=["model", "coefficient", "std_error", "ci_lower", "ci_upper", "n"])
     path = tmp_path / "paper.md"
-    write_paper_outline(path, contracts, pd.DataFrame(), cases, pd.DataFrame())
+    write_paper_outline(path, contracts, models, cases, pd.DataFrame())
     published = path.read_text(encoding="utf-8")
-    assert "NO/$0" in published
-    assert "$0.45" in published
+    assert "eleven retrieved pairs" in published
+    assert "scalar settlement of 0.45" in published
 
     index = cases.index[cases.case_id.eq("suit-adjudication-episode")][0]
     raw_settlement = cases.at[index, "settlement_evidence"]
@@ -162,11 +168,12 @@ def test_manuscript_withholds_static_observed_claims_after_protocol_input_change
     settlement["protocol_evidence"]["payout_numerators"] = [1, 0]
     cases.at[index, "settlement_evidence"] = json.dumps(settlement, sort_keys=True)
     assert cases.claim_relation_validated.all()  # Deliberately stale CSV flags.
-    write_paper_outline(path, contracts, pd.DataFrame(), cases, pd.DataFrame())
+    write_paper_outline(path, contracts, models, cases, pd.DataFrame())
     withheld = path.read_text(encoding="utf-8")
     assert "withheld" in withheld
     assert "NO/$0" not in withheld
-    assert "$0.45" not in withheld
+    assert "scalar settlement of 0.45" not in withheld
+    assert "Exhibit withheld" in (tmp_path / "figures/note-amounts.svg").read_text()
 
 
 def test_analysis_rerun_preserves_existing_research_log(

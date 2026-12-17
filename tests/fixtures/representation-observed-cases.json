@@ -175,7 +175,12 @@
         "closed": true,
         "closedTime": "2025-07-09 00:30:39+00",
         "umaResolutionStatus": "resolved",
-        "umaResolutionStatuses": "[\"proposed\", \"disputed\", \"proposed\", \"disputed\", \"proposed\", \"disputed\", \"proposed\", \"disputed\", \"proposed\", \"disputed\"]"
+        "umaResolutionStatuses": "[\"proposed\", \"disputed\", \"proposed\", \"disputed\", \"proposed\", \"disputed\", \"proposed\", \"disputed\", \"proposed\", \"disputed\"]",
+        "questionID": "0x0bf7a42b24b91417c1c1976cf99d153ac046f7bffd66c934291c94ddb742b743",
+        "conditionId": "0x655e5ca101c466b6293aa15e06173b78b293221803d56e35551f708cd82eb352",
+        "clobTokenIds": "[\"103864131794756285503734468197278890131080300305704085735435172616220564121629\", \"34379581789895528560281218239759280237277305372978794324822777438824410172683\"]",
+        "resolvedBy": "0x6A9D222616C90FcA5754cd1333cFD9b7fb6a4F74",
+        "negRisk": false
       },
       "source_check": "suit-market-current.json",
       "checked_at_utc": null,

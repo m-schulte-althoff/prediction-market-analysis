@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-10-13T01:10:11.036386+00:00",
+  "kalshi_source": "https://external-api.kalshi.com/trade-api/v2/historical/markets/KXCAGOVPRIMARY1ST-26JUN02-1ST-SHIL",
+  "kalshi": {
+    "ticker": "KXCAGOVPRIMARY1ST-26JUN02-1ST-SHIL",
+    "event_ticker": "KXCAGOVPRIMARY1ST-26JUN02-1ST",
+    "title": "Will Steve Hilton finish 1st in the 2026 California Governor primary election?",
+    "status": "finalized",
+    "result": "no",
+    "settlement_value_dollars": "0.0000",
+    "settlement_ts": "2026-07-11T00:39:59.561815Z",
+    "expiration_value": "Xavier Becerra",
+    "open_time": "2026-02-04T23:00:00Z",
+    "close_time": "2026-07-11T00:09:53Z",
+    "updated_time": "2026-07-12T18:27:22.082569Z",
+    "volume_fp": "7097451.77",
+    "rules_primary": "If Steve Hilton finishes in 1st place in the 2026 California Governor primary election, then the market resolves to Yes.",
+    "rules_secondary": "This market resolves based solely on the primary election results, not any subsequent general election. Ranking is determined by the specified counting method. For plurality voting: rank is based on vote count or percentage. For ranked choice voting: rank is determined by elimination order (runner-up is eliminated in final round for second place). For two-round systems: rank is based on final round results if it proceeds to second round, otherwise first-round totals. For proportional representation: rank follows the electoral authority's final seat allocation order. In case of exact ties, markets resolve proportionally (1/number of tied entities). Write-in candidates achieving the specified rank resolve all named candidate markets to No unless a specific \"Write-in\" or \"Other\" option exists. Candidates who withdraw or are disqualified after the filing deadline but remain on the ballot are ranked based on votes received. If the election is cancelled or postponed beyond expiration, all markets resolve to No.",
+    "early_close_condition": "This market will close and expire early if certified election results are published."
+  },
+  "family_rule_comparison": {
+    "baseline_case_id": "primary-first-vs-advance",
+    "baseline_kalshi_contract_id": "kalshi:KXCAGOVPRIMARY1ST-26JUN02-1ST-TSTE",
+    "comparison_method": "Whitespace normalization only; replace Tom Steyer with Steve Hilton in archived rule text. Compare all primary, secondary, and early-close clauses.",
+    "kalshi_full_rules_equal_after_candidate_substitution": true
+  },
+  "sha256": {
+    "kalshi-hilton-historical-2026-10-13.json": "feba3058cca9ebb1523f364d3afafbe0740d32e53b5f42e425d1730865f12586"
+  },
+  "boundaries": "Retrieved follow-up record, not restored September 10 sample. No inference about earlier price effects."
+}

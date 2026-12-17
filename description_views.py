@@ -95,6 +95,9 @@ def _case_cards(cases: pd.DataFrame) -> str:
                     ("A · qualifying condition", "signature_a"),
                     ("B · qualifying condition", "signature_b"),
                     ("A · settlement / scenario payout", "payout_a"),
+                    ("A · written-rule assessment", "written_rule_assessment_a"),
+                    ("B · written-rule assessment", "written_rule_assessment_b"),
+                    ("Scenario comparison", "scenario_payout_comparison"),
                     ("B · settlement / scenario payout", "payout_b"),
                     ("Interpretation", "explanation"),
                     ("Audit boundary", "audit_note"),
@@ -290,6 +293,8 @@ def write_data_descriptions(
             "b_platform",
             "observed_settlement_a",
             "observed_settlement_b",
+            "amount_evidence_a",
+            "amount_evidence_b",
         ]
     ]
 
@@ -506,14 +511,14 @@ def write_data_descriptions(
             xlim=(-0.12, 1.12),
             xticks=[0, 0.25, 0.5, 0.75, 1],
             ylim=(-0.65, max(len(labels) - 0.35, 0.65)),
-            xlabel="Recorded normalized contract settlement ($ per $1 maximum payout)",
+            xlabel="YES amount per $1 maximum (Kalshi recorded, Polymarket implied)",
         )
         ax.invert_yaxis()
         ax.grid(axis="x", alpha=0.18)
         figures["settlements"] = _chart(
             fig,
             figure_dir / "descriptions-settlements.svg",
-            "Observed contract settlements",
+            "Recorded and endpoint-implied YES amounts",
             "Circles are contract A; diamonds are B. Blue is Kalshi, coral is Polymarket. "
             "Cases form a separate purposive evidence inventory.",
         )

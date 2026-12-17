@@ -1,0 +1,6 @@
+Study,Decision and evidence,What follows
+Gebele and Matthes (2026),Match binary claims across venues using rule semantics and execution data,Establish equivalence or inclusion for arbitrage. A missed station mismatch changes the relation
+"Nechepurenko (2026a, 2026c)",Reconstruct admissible settlements and compare decision and finality clocks across versions,Public decidability and comparable finality require appropriate version and endpoint support
+"Capponi, Gliozzo, and Zhu (2026)",Evaluate proposed market relationships against settlement in v3 and returns in v4,Settlement compatibility and signed comovement support different uses of related markets
+"Seok, Lee, and Wang (2026) and G. Wang (2026)","Study wallet exit after a disputed resolution and prices during adjudication disputes, respectively",Participation and pricing can respond to institutional decisions. These studies observe those outcomes directly
+This study,"Compare independently specified scoring labels with versioned claims, realized amounts and separating histories","Admit a claim for a stated target, exclude it, or identify the institutional input that leaves the assessment unresolved"

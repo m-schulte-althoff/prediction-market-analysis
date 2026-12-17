@@ -1,10 +1,8 @@
 # Research Status
 
-Updated 2026-10-15 under approved cycle 2026-10-15-01, P1–P6.
+Updated 2026-11-30 under approved November 30 execution of the November 25 plan, P1–P6.
 
-On June 2, 2026, Steve Hilton finished second in California’s gubernatorial primary and advanced to the general election. California’s nonpartisan primary sends the two candidates with the most votes to the next round, so finishing first and advancing are different achievements. Kalshi listed a contract on whether Hilton would finish first; Polymarket listed one on whether he would advance. The archived Kalshi record shows NO and a zero settlement, while the Polymarket record shows resolved YES, corresponding to a full unit payout. The certified election result and both records therefore describe a consistent outcome: Hilton qualified without taking first place. [Certified results](https://elections.cdn.sos.ca.gov/sov/2026-primary/sov/06-sov-summary.pdf) and the [contract audit](REPRESENTATION_CASEBOOK.md) identify the event and the claims separately.
-
-The distinction matters when prices are used beyond the individual contract. If an analyst pooled these two prices as estimates of ‘Hilton’s primary prospects,’ the combined series would mix forecasts of first place with forecasts of advancing. Scoring both against a single outcome would likewise evaluate different targets as though they were the same forecast. Positions in the two contracts would not form an exact offset in the observed second-place outcome. These are consequences of their specified claims; the case does not show that traders or analysts actually made those mistakes.
+Hilton finished second in California’s top-two primary. Kalshi recorded a zero first-place settlement and Polymarket’s resolved advancement endpoint implied one. A published cross-venue election evaluation explicitly selected advancement and excluded finishing order.
 
 ## Main interpretation
 
@@ -19,7 +17,7 @@ The fixed historical sample contains 19,500 contracts (Kalshi: 12,251; Polymarke
 
 Kalshi coverage selects 120 high-volume series and caps each acquisition tier. Polymarket coverage selects high-volume closed markets using a flawed historical sports filter. `gameStartTime` wrongly flagged named minerals and suit markets as sports. The classifier is repaired for future acquisition; omitted historical records are not restored by that repair. The 23,700 scanned minus 8,000 retained difference is 15,700, with no established sports/overflow split. These portfolios are purposive, use different category/family schemes, and support no population ranking.
 
-September 10 is the legacy snapshot label, not a verified HTTP acquisition timestamp. Three Polymarket source updates fall on September 11; the discrepancy remains unresolved. Missing historical caches now fail before network access. Date-only retrieval boundaries and metadata elapsed time are exposure proxies. The audit separates scheduled future openings, positive-volume same-day openings and close-before-open records; neither clipping nor alternate date conventions establishes that rules preceded trading.
+September 10 is the legacy snapshot label, not a verified HTTP acquisition timestamp. Three Gamma market records and parent events attached to 287 contracts carry September 11 updates (98 distinct parent events). These fields do not timestamp a specific rule edit. Missing historical caches now fail before network access. Date-only retrieval boundaries and metadata elapsed time are exposure proxies. The audit separates scheduled future openings, positive-volume same-day openings and close-before-open records; neither clipping nor alternate date conventions establishes that rules preceded trading.
 
 Outcome provenance separates Kalshi recorded binary results and scalar settlements from Polymarket final-status endpoint prices and unresolved price inference. Fifteen proposed-status and 38 missing-status endpoint records are qualified separately; two `settled` statuses count as recorded final status. Six Kalshi scalar settlements and ten Polymarket intermediate-price cases remain separate categories. See [data sources](../DATA_SOURCES.md) and the sample audit tables for the exact ledger.
 
@@ -53,9 +51,8 @@ The preferred pooled coefficient uses one within-platform SD of the text index a
 
 Volume selection, retrospective rules, family concentration and incomplete exposure metadata limit interpretation to these selected portfolios. Subgroup significance differences do not test heterogeneity.
 
-The current cycle's [independent reproduction](paper-revision/2026-10-15-01/scratch-empirics/reproduction-results.json) uses the final field-invariant features. Its top five families contribute 66.86% of focal sandwich variance. Omitting the largest family by row count (2,000 rows) gives β=−0.1199, family-clustered SE 0.0402 and 95% interval [−0.1986, −0.0411], n=17,500. This bounded diagnostic does not establish broad robustness or causality. The older 69.48% concentration belongs to the earlier frozen specification and is retained only as historical evidence. No further deletion grid was run.
+The October cycle's [independent reproduction](paper-revision/2026-10-15-01/scratch-empirics/reproduction-results.json) uses the final field-invariant features. Its top five families contribute 66.86% of focal sandwich variance. Omitting the largest family by row count (2,000 rows) gives β=−0.1199, family-clustered SE 0.0402 and 95% interval [−0.1986, −0.0411], n=17,500. This bounded diagnostic does not establish broad robustness or causality. The older 69.48% concentration belongs to the earlier frozen specification and is retained only as historical evidence. No further deletion grid was run.
 ## Approved scope and remaining evidence
 
-P1–P6 are approved in paper-revision/2026-10-15-01/APPROVED_PROMPT_PLAN.md, with the user's prose amendments. P2 adds one question's pinned protocol state and creator updates; the HTTP-403 historical-log limit is recorded in P2_OUTCOME.md. O1–O4, broader samples, price/comprehension studies and another critic round remain excluded. Source/version gaps limit exhaustive rule claims. Metadata endDate is an exposure/window proxy, not necessarily the operative rule deadline. New updates and sources never backdate the original snapshots.
-
-Manuscript: [PAPER_OUTLINE.md](PAPER_OUTLINE.md). Persistent research history is in research-log.md; cycle outcomes and validation are in paper-revision/2026-10-15-01/.
+The approved November implementation uses a versioned crosswalk, a certified rank comparison and dated election product filings. The five figures and three article tables are regenerated with the article. The historical rule and price limits remain material.
+Read the [manuscript](PAPER_OUTLINE.md), the [November revision](paper-revision/2026-11-30-01/REVISION_SUMMARY.md) and the [research log](research-log.md).

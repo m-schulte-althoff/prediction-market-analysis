@@ -40,7 +40,7 @@ KALSHI_EVENT_TICKERS = ("KXPRESPERSON-28", "KXFEDDECISION-26SEP")
 # Overlap/non-nesting uses three existence witnesses, not an inclusion inference.
 CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
     "minerals-agreement-vs-signature": (
-        "ed8daafb88abe332d9ec43d4b1510275cafbf5110d69bbafc83b0dab7a1e8cab",
+        "6f2862039e075a06c9bad8a8fd0acf7fadf7e20888d598b93ce365e1206ac554",
         ClaimRelation.OVERLAP_NON_NESTED,
         "question_rule_binary_model",
         "Both governments announce a rare-earth deal on March 31 but never formally adopt "
@@ -52,7 +52,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "these successive contracts are not a synchronized market pair.",
     ),
     "fed-quantization-convention": (
-        "0c2a502e434a72bf76328a514317d9ab7bc00276cbf0bd7478337a0fa2dcb245",
+        "69690a472c18c7a3b3944fb2b4f63ddb16429fbe849bb603daefce1f25505ad1",
         ClaimRelation.NON_EQUIVALENT_UNCLASSIFIED,
         "binary_reading_unvalidated",
         "The 12.5 bp witness proves non-equivalence conditional on literal Kalshi wording. "
@@ -61,7 +61,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "the next meeting. No full-state binary mapping or global inclusion is validated.",
     ),
     "primary-first-vs-advance": (
-        "e0d99d66691402e4af6dda7592022c65b4b8a23dae77b43cd4cc30d0ca740937",
+        "a221f8d31bc7ff39c59abb3d8b5f0774489ebe4d24448f590e94dd3e71c0acb2",
         ClaimRelation.NON_EQUIVALENT_UNCLASSIFIED,
         "non_binary_exceptions",
         "Second place without a tie establishes payout divergence. Kalshi pays 1/n in "
@@ -71,7 +71,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "The full Kalshi mapping is not binary; no binary subset restriction is imposed.",
     ),
     "leader-announcement-vs-departure": (
-        "2cb60221eadc28c2339c8d2d6e8ee1d7923185bbbd4d92c4daf44166fe96328b",
+        "357c4e49b27b6d6354f669fa03d9a992cb6fe8a30c199d65f1f1062604705cee",
         ClaimRelation.NON_EQUIVALENT_UNCLASSIFIED,
         "non_binary_and_adjudicated_exceptions",
         "Announcement and competing-departure witnesses establish payout divergence. "
@@ -81,7 +81,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "has a December 31 ET fallback. No global binary superset restriction is justified.",
     ),
     "suit-category-boundary": (
-        "4adc9d5061b96588dab2d6cdafc8ec5f7ea565739615b1e7537c4a91abb3d623",
+        "94fbb846e1cf8655f58a409d75faa104b9869921948c4bb30c22de95c9bf1e6f",
         ClaimRelation.NOT_APPLICABLE,
         "delegated_determination",
         "Authenticity and May 22-June 30 image/release requirements fix evidence conditions, "
@@ -90,7 +90,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "is supplied. This is one contract, not a pairwise divergence claim.",
     ),
     "hilton-first-vs-advance": (
-        "f7d08b8952136ae4a31ccf4c0725f6369f90d3b02a07c76f7641d9f608e7cc2f",
+        "34aefd46a8cf521c367f736eaebbd5c2252b5b9823086716cb8970f43a399c83",
         ClaimRelation.NON_EQUIVALENT_UNCLASSIFIED,
         "non_binary_exceptions",
         "Archived first-place and advancement records plus certified second place establish "
@@ -101,7 +101,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "No binary subset restriction follows from the realized contrast.",
     ),
     "khamenei-death-allocation": (
-        "3dc237c2a4f84c5ebb2cbebb3aec7d3f48fb4bbaae95975caf4c4c63f3279889",
+        "a150918e49d8b256f24f019b76f6677b8b07acd28f895c470b87238a8530d71e",
         ClaimRelation.NON_EQUIVALENT_UNCLASSIFIED,
         "non_binary_and_adjudicated_exceptions",
         "Both archived and follow-up official records establish a normalized 0.45/1 contrast. "
@@ -114,7 +114,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "reimbursements. No global binary-event restriction is validated.",
     ),
     "suit-adjudication-episode": (
-        "c5a54f792bac882865be0c55795a5dfcb3490699e1e1caf092dd3a976f19ddb2",
+        "f863f2deb1a8839ea8d431f00940127d9cd7d5f00df6948e119f502530a5692d",
         ClaimRelation.NOT_APPLICABLE,
         "delegated_determination",
         "The question names credible-reporting consensus and image/time/authenticity "
@@ -125,7 +125,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
         "relation or institutional incompleteness is established.",
     ),
     "minerals-observed-chronology": (
-        "d35145dfbce3b3f164473b64fb10781bb3f5bbeca886cd94ab1d401210bb9013",
+        "a57287073a21f3ce1f999ae6a638f86f44aca78e04f1720efd2960736c68de9d",
         ClaimRelation.OVERLAP_NON_NESTED,
         "question_rule_binary_model",
         "The supplied question rules match the successive minerals witnesses: announcement-only "
@@ -140,7 +140,7 @@ CLAIM_AUDITS: dict[str, tuple[str, ClaimRelation, str, str]] = {
 AUDIT_ASSERTION_FIELDS = (
     "signature_a", "signature_b", "witness_state", "payout_a", "payout_b",
     "secondary_witness_state", "secondary_payout_a", "secondary_payout_b",
-    "truth_condition_divergent", "determinacy_issue", "scenario_status", "evidence_kind",
+    "scenario_status", "evidence_kind",
     "event_sources", "settlement_evidence", "chronology", "observed_settlement_a",
     "observed_settlement_b",
 )
@@ -165,6 +165,34 @@ def case_assertion_fingerprint(row: dict[str, Any]) -> str:
     return hashlib.sha256(encoded).hexdigest()
 
 
+# Conditional assessments assume only the inputs named in each scenario.
+# A returned endpoint never supplies a missing independent input.
+SUIT_POSITIONS = [
+    "103864131794756285503734468197278890131080300305704085735435172616220564121629",
+    "34379581789895528560281218239759280237277305372978794324822777438824410172683",
+]
+RULE_ASSESSMENTS = {
+    "hilton-first-vs-advance": ("fixed by certified rank", "fixed by certified advancement"),
+    "primary-first-vs-advance": ("fixed in untied rank witness", "fixed in advancement witness"),
+    "fed-quantization-convention": ("conditional on literal bucket", "fixed by rounding witness"),
+    "minerals-agreement-vs-signature": (
+        "fixed in stipulated witness",
+        "fixed in stipulated witness",
+    ),
+    "minerals-observed-chronology": ("March reporting evidence unresolved", "fixed by signature"),
+    "khamenei-death-allocation": (
+        "reference price or committee allocation missing",
+        "fixed by confirmed loss of position",
+    ),
+    "leader-announcement-vs-departure": (
+        "conditional on specified departure route",
+        "fixed in stipulated witness",
+    ),
+    "suit-adjudication-episode": ("authorized reporting judgment required", "inapplicable"),
+    "suit-category-boundary": ("authorized reporting judgment required", "inapplicable"),
+}
+
+
 def add_claim_relations(cases: pd.DataFrame) -> pd.DataFrame:
     """Attach manual representation audits only to their verified archived rule versions."""
 
@@ -178,8 +206,7 @@ def add_claim_relations(cases: pd.DataFrame) -> pd.DataFrame:
             _, relation, status, basis = audit
             basis = (
                 "Scope: supplied API fields and explicitly linked evidence; historical "
-                "governing specifications and all platform fallbacks are not certified. "
-                + basis
+                "governing specifications and all platform fallbacks are not certified. " + basis
             )
             confidence = (
                 "conditional on literal archived wording"
@@ -193,18 +220,59 @@ def add_claim_relations(cases: pd.DataFrame) -> pd.DataFrame:
                 "audit of their stated scope; manual review required. Dependent assertions "
                 "withheld."
             )
-            confidence = "unreviewed"
+            confidence = "withheld"
             for key in (
-                "signature_a", "signature_b", "witness_state", "payout_a", "payout_b",
-                "secondary_witness_state", "secondary_payout_a", "secondary_payout_b",
-                "observed_settlement_a", "observed_settlement_b", "explanation", "audit_note",
+                "signature_a",
+                "signature_b",
+                "witness_state",
+                "payout_a",
+                "payout_b",
+                "secondary_witness_state",
+                "secondary_payout_a",
+                "secondary_payout_b",
+                "observed_settlement_a",
+                "observed_settlement_b",
+                "explanation",
+                "audit_note",
             ):
                 if key in row:
                     row[key] = "Withheld pending a supported input-version audit."
-            for key in ("truth_condition_divergent", "determinacy_issue"):
-                if key in row:
-                    row[key] = False
             row["scenario_status"] = "unreviewed; dependent scenario/settlement assertions withheld"
+        paired = validated and relation != ClaimRelation.NOT_APPLICABLE
+        assessment = RULE_ASSESSMENTS.get(str(row["case_id"]), ("unassessed", "unassessed"))
+        if not validated:
+            assessment = ("withheld", "withheld")
+        split = "withheld"
+        if validated:
+            if not paired:
+                split = "inapplicable"
+            elif row.get("evidence_kind") == "observed_chronology":
+                split = "observed agreement"
+            elif row.get("evidence_kind") == "observed_settlement_divergence":
+                split = "observed split"
+            else:
+                split = (
+                    "hypothetical split"
+                    if row.get("payout_a") != row.get("payout_b")
+                    else "unassessed"
+                )
+        amount_evidence = {}
+        for side in ("a", "b"):
+            source = "withheld"
+            if validated:
+                if row.get(f"{side}_contract_id") == "not-a-second-contract":
+                    source = "inapplicable"
+                elif row.get("evidence_kind") == "hypothetical_rule_witness":
+                    source = "hypothetical rule application"
+                elif row.get(f"{side}_platform") == "Kalshi":
+                    source = "recorded settlement value"
+                elif row["case_id"] == "suit-adjudication-episode":
+                    source = "resolved endpoint and corroborated protocol payout"
+                elif row.get(f"{side}_platform") == "Polymarket":
+                    source = "implied by resolved YES-oriented endpoint"
+                else:
+                    source = "unassessed"
+            amount_evidence[f"amount_evidence_{side}"] = source
         implication = probability_implication(relation)
         applicable = (
             validated and status == "determinate_binary" and implication.diagnostic_available
@@ -212,6 +280,20 @@ def add_claim_relations(cases: pd.DataFrame) -> pd.DataFrame:
         records.append(
             {
                 **{str(key): value for key, value in row.items()},
+                "truth_condition_divergent": (
+                    relation != ClaimRelation.EQUIVALENT
+                    if paired and relation != ClaimRelation.UNCLASSIFIED
+                    else None
+                ),
+                "scenario_payout_comparison": split,
+                **amount_evidence,
+                "written_rule_assessment_a": assessment[0],
+                "written_rule_assessment_b": assessment[1],
+                # Legacy flag only has a truth value when both relevant inputs fix the amount.
+                "determinacy_issue": (
+                    False if all(value.startswith("fixed") for value in assessment) else None
+                ),
+                "coder_confidence": confidence,
                 "claim_relation": relation.value,
                 "claim_relation_validated": validated,
                 "audit_input_sha256": fingerprint,
@@ -365,8 +447,6 @@ def _case(
     contract_a: dict[str, str],
     contract_b: dict[str, str],
     retrieval_date: str,
-    truth_condition_divergent: bool,
-    determinacy_issue: bool,
     coder_confidence: str = "high",
     explanation: str = "",
     audit_note: str = "",
@@ -393,8 +473,6 @@ def _case(
         "witness_state": witness_state,
         "payout_a": payout_a,
         "payout_b": payout_b,
-        "truth_condition_divergent": truth_condition_divergent,
-        "determinacy_issue": determinacy_issue,
         "coder_confidence": coder_confidence,
         "retrieval_date": retrieval_date,
         "evidence_role": "documentary exhibit within stated source scope; not an average effect",
@@ -494,8 +572,6 @@ def build_representation_case_matrix(
             contract_a=election_a,
             contract_b=election_b,
             retrieval_date=retrieval_date,
-            truth_condition_divergent=True,
-            determinacy_issue=False,
             explanation=(
                 "Winning the news call and actually taking office are different milestones."
             ),
@@ -517,8 +593,6 @@ def build_representation_case_matrix(
             contract_a=fed_a,
             contract_b=fed_b,
             retrieval_date=retrieval_date,
-            truth_condition_divergent=True,
-            determinacy_issue=False,
             explanation=(
                 "Even numerical markets need a rule for assigning an unusual measurement "
                 "to an answer bucket."
@@ -549,8 +623,6 @@ def build_representation_case_matrix(
             contract_a=minerals_a,
             contract_b=minerals_b,
             retrieval_date=retrieval_date,
-            truth_condition_divergent=True,
-            determinacy_issue=False,
             explanation="Saying 'we have a deal' and signing the deal are different milestones.",
             audit_note=(
                 "Successive Polymarket contracts also differ in dates, rare-earth versus "
@@ -562,7 +634,7 @@ def build_representation_case_matrix(
             case_id="suit-category-boundary",
             phenomenon="Zelenskyy wearing a suit",
             scope="within-contract",
-            mechanism="category-boundary indeterminacy",
+            mechanism="delegated reporting criterion",
             signature_a="photographed or videotaped wearing a suit; no garment definition",
             signature_b="hypothetical borderline attire with differing descriptions",
             witness_state=(
@@ -578,8 +650,6 @@ def build_representation_case_matrix(
             contract_a=suit_a,
             contract_b=within_state,
             retrieval_date=retrieval_date,
-            truth_condition_divergent=False,
-            determinacy_issue=False,
             explanation=(
                 "People can see the same clothing and still disagree "
                 "about whether it counts as a suit."
@@ -662,8 +732,6 @@ def _leader_departure_case(
         contract_a=a,
         contract_b=b,
         retrieval_date=retrieval_date,
-        truth_condition_divergent=True,
-        determinacy_issue=False,
         explanation=(
             "Leaving office at some point and being the first listed leader "
             "to leave are different bets."
@@ -727,8 +795,6 @@ def _primary_advancement_case(
         contract_a=contracts["kalshi"],
         contract_b=contracts["polymarket"],
         retrieval_date=retrieval_date,
-        truth_condition_divergent=True,
-        determinacy_issue=False,
         explanation=(
             "A runner-up can lose the contest for first place and still qualify for the next round."
         ),
@@ -807,6 +873,28 @@ def _observed_cases(payload: dict[str, Any], retrieval_date: str) -> list[dict[s
         a = _contract_fields(platform_a, source["a"])
         amount_a, evidence_a = _settlement_evidence(platform_a, source["a"])
         if name == "suit":
+            # The pinned protocol record and Gamma identify one ordered pair of positions.
+            # The reviewed fingerprint binds both sources, including slot order and orientation.
+            evidence_a.update({key: source["a"].get(key) for key in (
+                "questionID", "conditionId", "clobTokenIds", "resolvedBy", "negRisk"
+            )})
+            protocol = source.get("protocol_evidence", {})
+            tokens = evidence_a["clobTokenIds"]
+            if isinstance(tokens, str):
+                with suppress(ValueError):
+                    tokens = json.loads(tokens)
+            labels = evidence_a["outcomes"]
+            if isinstance(labels, str):
+                labels = json.loads(labels)
+            evidence_a["linked_ordered_positions"] = (
+                evidence_a["questionID"] == protocol.get("question_id")
+                and evidence_a["conditionId"] == protocol.get("condition_id")
+                and evidence_a["resolvedBy"] == protocol.get("adapter")
+                and evidence_a["negRisk"] is False
+                and labels == ["Yes", "No"]
+                and tokens == SUIT_POSITIONS
+                and protocol.get("payout_numerators") == [0, 1]
+            )
             b = {
                 "platform": "Adjudication procedure", "contract_id": "not-a-second-contract",
                 "question": "How is the garment category interpreted?",
@@ -826,7 +914,9 @@ def _observed_cases(payload: dict[str, Any], retrieval_date: str) -> list[dict[s
             "checked_at_utc": source.get("checked_at_utc"),
             "original_http_acquisition_time": payload.get("original_http_acquisition_time"),
             "boundary": (
-                "Recorded contract outcomes; no token redemption or account cash-flow audit."
+                "Kalshi settlement value; Polymarket implied amount from resolved "
+                "YES-oriented endpoints. "
+                "Separate protocol corroboration only for the suit. Holder receipts unobserved."
             ),
         }, ensure_ascii=False, sort_keys=True)
         common: dict[str, Any] = {
@@ -855,8 +945,7 @@ def _observed_cases(payload: dict[str, Any], retrieval_date: str) -> list[dict[s
                     "first (28.0%), Hilton second (24.6%) and Steyer third (22.8%)."
                 ),
                 payout_a="NO; recorded normalized settlement $0",
-                payout_b="resolved YES; normalized payout $1",
-                truth_condition_divergent=True, determinacy_issue=False,
+                payout_b="resolved YES; implied normalized amount $1",
                 evidence_kind="observed_settlement_divergence",
                 scenario_status="observed event and recorded final settlement contrast",
                 chronology=(
@@ -893,8 +982,7 @@ def _observed_cases(payload: dict[str, Any], retrieval_date: str) -> list[dict[s
                     "contracts recorded scalar 45-cent and resolved-YES settlements."
                 ),
                 payout_a="scalar; recorded normalized settlement $0.45",
-                payout_b="resolved YES; normalized payout $1",
-                truth_condition_divergent=True, determinacy_issue=False,
+                payout_b="resolved YES; implied normalized amount $1",
                 evidence_kind="observed_settlement_divergence",
                 scenario_status="observed departure episode and recorded final settlement contrast",
                 chronology=(
@@ -936,9 +1024,8 @@ def _observed_cases(payload: dict[str, Any], retrieval_date: str) -> list[dict[s
                     "credible reporting had not confirmed a qualifying suit appearance. "
                     "The market record reports NO, corroborated by the linked protocol read."
                 ),
-                payout_a="resolved NO; normalized payout $0",
+                payout_a="resolved NO; implied amount $0, corroborated by the protocol",
                 payout_b="N/A; this is one contract and its adjudication procedure",
-                truth_condition_divergent=False, determinacy_issue=False,
                 evidence_kind="observed_adjudication",
                 scenario_status=(
                     "observed creator updates, recorded NO and pinned protocol corroboration"
@@ -988,9 +1075,8 @@ def _observed_cases(payload: dict[str, Any], retrieval_date: str) -> list[dict[s
                     "The U.S. Treasury and Ukrainian ministry record an April 30, 2025 "
                     "signing; the later signed-deal contract records YES and May 4 closure."
                 ),
-                payout_a="resolved YES; normalized payout $1",
-                payout_b="resolved YES; normalized payout $1",
-                truth_condition_divergent=False, determinacy_issue=False,
+                payout_a="resolved YES; implied normalized amount $1",
+                payout_b="resolved YES; implied normalized amount $1",
                 evidence_kind="observed_chronology",
                 scenario_status=(
                     "observed chronology and two recorded YES outcomes; no realized split"
@@ -1067,7 +1153,7 @@ def write_casebook(path: Path, cases: pd.DataFrame) -> None:
                 f"- Plain-language explanation: {row['explanation']}",
                 f"- Qualifying condition A ({row['a_platform']}): {row['signature_a']}",
                 f"- Qualifying condition B ({row['b_platform']}): {row['signature_b']}",
-                f"- {'Implied payouts' if hypothetical else 'Recorded settlements'}: "
+                f"- {'Implied payouts' if hypothetical else 'Final amounts and evidence'}: "
                 f"A = {row['payout_a']}; B = {row['payout_b']}",
                 f"- Contract identifiers: A = {row['a_contract_id']}; B = {row['b_contract_id']}",
                 f"- Audit boundary: {row['audit_note']}",
@@ -1079,6 +1165,10 @@ def write_casebook(path: Path, cases: pd.DataFrame) -> None:
                 f"coherence test applicable (semantic gate): {row['coherence_test_applicable']}",
                 f"- Sources: [A: {row['a_platform']}]({row['a_url']})"
                 + (f"; [B: {row['b_platform']}]({row['b_url']})" if row["b_url"] else ""),
+                f"- Pair relation: {row['claim_relation']}. "
+                f"Scenario: {row['scenario_payout_comparison']}.",
+                f"- Written-rule assessment A: {row['written_rule_assessment_a']}. "
+                f"B: {row['written_rule_assessment_b']}.",
                 f"- Exact archived rules: {row['a_rule']} || {row['b_rule']}",
                 (
                     f"- Snapshot date label: {row['retrieval_date']}; "

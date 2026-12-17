@@ -1,5 +1,14 @@
 # Change Log
 
+## 2026-11-30
+
+- Recast the manuscript as an ISR methodological Research Note on forecast benchmark eligibility, with five vector figures, three tables and a complete candidate crosswalk.
+- Bound the suit payout to ordered protocol evidence and added a portable documentary replication package for the original cases and new comparisons.
+
+## 2026-11-11
+
+- Added a local FU-template manuscript presentation with editable conceptual figures, English speaker notes and source documentation, integrating the case findings as bounded theoretical models. Presentation artifacts are Git-ignored under `slides/`.
+
 ## 2026-10-15
 
 - Added a reproducible offline HTML data atlas with descriptive tables, six SVG graphs and a filterable audited case inventory, connecting sample composition and outcome provenance to the study's construct definitions.
